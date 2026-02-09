@@ -95,6 +95,17 @@ A BibTeX entry for citation:
 }
 ```
 
+and the BibTeX entry for this repo:
+
+```
+@software{morgado_aqipt_2024,
+  author  = {Morgado, Manuel},
+  title   = {AQiPT: Atomic Quantum Information Processing Tool (Python)},
+  year    = {2024},
+  url     = {https://github.com/AQiPT/AQiPT-python},
+  note    = {Open-source quantum control and simulation framework for neutral-atom platforms}
+}
+```
 
 ---
 
